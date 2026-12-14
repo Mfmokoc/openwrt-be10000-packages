@@ -1,0 +1,6 @@
+0b7fa6072e06544dfeedc71686e5f23420cdf6a60432f7c9c096aa2bb9cd9180  ./packages/aarch64_cortex-a53/packages.adb
+5f39d9223c3fbdbac19a7c8a0a0b295a94c2b0ebbd83726f1b98d809d70f807d  ./packages/aarch64_cortex-a53/public-key.pem
+c7474f89d444d8fa2ceedf9b8fe947352e22103b51ae38aec4aca90aa8735172  ./packages/aarch64_cortex-a53/yggdrasil-0.5.15-r1.apk
+69e3671a172677cb573f9293283c1d9a8e6d254be94fd774d17c16ff537ed2cd  ./README.md
+8fbc290a6f182ce9c853e2b2423eedc67313a3ac64214e34c9a2dfa828c65295  ./v2raya/hooks/be10000-config-transform.uc
+30fd2e5267ac5ff9db80519c875a44302a7cd2f6f43ef37bff079c688c95e3eb  ./v2raya/hooks/be10000-core-hook.sh
