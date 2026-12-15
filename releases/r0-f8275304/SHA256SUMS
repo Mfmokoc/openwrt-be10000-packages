@@ -61,7 +61,7 @@ e2ff093ae49d424f192bc5f3d2202dfbc8638fd4c1fc1cb3ce99d90873a264d1  ./packages/aar
 48bd6f284f3d4876c76fc31e3fabaa6b2f3e62533fc3e08e1feda378220419df  ./packages/aarch64_cortex-a53/base/odhcp6c-2026.06.27~10a52220-r3.apk
 97335f33b4ef439e652a4ace0bec4bb250fe75ea77430bf38f59256f007e0e4f  ./packages/aarch64_cortex-a53/base/odhcpd-ipv6only-2026.06.29~5d7be43f-r1.apk
 6db384112e52d9a783d336991dc2a5e416a330902bf7b849cd1fbbd1f40c390c  ./packages/aarch64_cortex-a53/base/openwrt-keyring-2025.12.10~f0670054-r1.apk
-3a49092d02972e7d6c5936765fe371fa9fd0951ca009df8e7d9e2217d808dca7  ./packages/aarch64_cortex-a53/base/packages.adb
+e9feea5a069c26e1ec622bd8c5a09ba99e8273a8ebd8758f815e4ff969773c7a  ./packages/aarch64_cortex-a53/base/packages.adb
 ecf0a0105bceecec1ee16edc1792fcb7f5977ba602e8923effcf7341ceec75a9  ./packages/aarch64_cortex-a53/base/ppp-2.5.2-r5.apk
 910c06b2bca70d6742e8c425d9cb1511710e39b401ea3963b56d2640ee0a5e59  ./packages/aarch64_cortex-a53/base/ppp-mod-pppoe-2.5.2-r5.apk
 e2292ece8fabc6f40ec469aa7a45b1a7130f14d7874ed568e06573681ab9e7d4  ./packages/aarch64_cortex-a53/base/procd-2026.03.13~58eb263d-r1.apk
@@ -115,7 +115,7 @@ e7ff7bd8347d46c7f75df367a6e9e203983ae9be3a1135458a18a03316f7d475  ./packages/aar
 2480c37f634cfa1759db51265ee51480a7e471649d2837ef8321eeea1d5a4091  ./packages/aarch64_cortex-a53/luci/luci-proto-ppp-26.345.78775~a82301f.apk
 0c1a675c5f7bb652c54ebd7d16feb7e44c46505872896bbea737e481b230bee4  ./packages/aarch64_cortex-a53/luci/luci-ssl-26.345.78775~a82301f.apk
 5fdc22dc8db2b88e2e0588451fbec39a3bd441edc407c09821111d250bef6a84  ./packages/aarch64_cortex-a53/luci/luci-theme-bootstrap-26.345.78775~a82301f.apk
-5ed347a0512c529a81b53aa6a818ecd166ec841bc39845b740628ce8c82ff337  ./packages/aarch64_cortex-a53/luci/packages.adb
+77efec60a474d6921666ded598b6d67f164abc5c1f2283fc243abf0ad73582dd  ./packages/aarch64_cortex-a53/luci/packages.adb
 76c1928ff8f39db8c0bad20b693a238c989a06ecb254d75073021905d23e8e29  ./packages/aarch64_cortex-a53/luci/rpcd-mod-luci-20240305-r1.apk
 97a1b8116b7cd43c78c835b3c75fb2a8f031306e23d91364b0ceee0cac4c3bb1  ./packages/aarch64_cortex-a53/luci/rpcd-mod-rrdns-20170710.apk
 b43be45159d5ad2b1e9dcf33f892c8bd44f32fbe299a9e9a18ddfae810cd13f2  ./packages/aarch64_cortex-a53/luci/ucode-mod-html-1.apk
@@ -133,7 +133,7 @@ d10caf27bc2ab5bd3745eb2929bfd76c9c27097a1cf2f266bfc2d595c3e92515  ./packages/aar
 30e99c4967585055d6a5fd8e8e23bdbd4d5b748e4aae2ec2feccc97c74b35cb1  ./packages/aarch64_cortex-a53/packages/libparted-3.6-r2.apk
 12306be415add9c55fe3c240b50fd3bc2a47b59fa1521fd94e1f7d20799cbdf0  ./packages/aarch64_cortex-a53/packages/libudev-zero-1.0.4-r1.apk
 f0c4c2c8e686ac89835a6414a98b2f757f18d8c11a0fa5f47b285cd5076718f1  ./packages/aarch64_cortex-a53/packages/liburcu-0.15.5-r1.apk
-20732da0aa39d9b5532e04ae378aa83ee6ac123d250170bef4ee2560b12f4c37  ./packages/aarch64_cortex-a53/packages/packages.adb
+fb1f32fe595131d58d90f7b8ccc9c7510321ed4f67d1f239dcfbb32ba30e8ad1  ./packages/aarch64_cortex-a53/packages/packages.adb
 b85a25c052c1d7399758c4ceb31e61a77219c98bb63bc8c7bf3e775dfde9f66b  ./packages/aarch64_cortex-a53/packages/parted-3.6-r2.apk
 8cae30e1e4596f7741b8cf1c6722a6f7c9c17f239a6e96db4f5b92e07ea94407  ./packages/aarch64_cortex-a53/packages/smartmontools-7.5-r1.apk
 67809bc95e928d7cf74226248b5cb40787996850dc7effd19177b6e570ba4fb1  ./packages/aarch64_cortex-a53/packages/usbids-0.407-r1.apk
@@ -250,7 +250,7 @@ ee122bdc3f716133dad3a9fccd92a714e9bad9104c01fc2dd62a9c1a6dfb63a8  ./targets/qual
 a9685455c45c7a785db66e7b8d824fa64ce793daa2ca6f790780a5c5efc8dc8b  ./targets/qualcommbe/ipq95xx/packages/libstdcpp6-14.3.0-r5.apk
 3b18de4ca9d79be46d656d973b69643046a4f5af5d434b008206319db3fb78eb  ./targets/qualcommbe/ipq95xx/packages/mtd-27.apk
 5da18de6364afda1323cf6125b4ce6da8b0198c8c4f9c6f88ba2395b08fc7bf5  ./targets/qualcommbe/ipq95xx/packages/nand-utils-2.3.0-r1.apk
-8517e62b4489fc6bf4af486410aa3b3ccaed9f91af64e2bb7d154f2b36f7eec4  ./targets/qualcommbe/ipq95xx/packages/packages.adb
+8501842a07730674d051299bbacbc8dfb32d79cab03ec4f90b70a6cc31c8ab47  ./targets/qualcommbe/ipq95xx/packages/packages.adb
 12ebb5758c3d66a0386f094fdd956b4fb8c594f94f1684b7deaf6a2907f44801  ./targets/qualcommbe/ipq95xx/packages/ubi-utils-2.3.0-r1.apk
 036c3b03a35b2198a57abaa0bf0b192b808ea7d688f443852f50866f27ae6c29  ./targets/qualcommbe/ipq95xx/packages/uboot-envtools-2025.10-r5.apk
 1b346fb88badf6becfb983914c1008f5630b4e9543e7ea995048c7a7c3057c9d  ./version.buildinfo
