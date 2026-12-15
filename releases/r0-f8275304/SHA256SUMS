@@ -142,7 +142,7 @@ b85a25c052c1d7399758c4ceb31e61a77219c98bb63bc8c7bf3e775dfde9f66b  ./packages/aar
 5f39d9223c3fbdbac19a7c8a0a0b295a94c2b0ebbd83726f1b98d809d70f807d  ./public-key.pem
 bb6f5bfc9f639e93848c9a4d496637c373a724b1cb345c3218138fbae64eae1d  ./README.md
 817abead878895b70a8062e9ae35cacb4d4c4c251c6651aedb7e93b179db0148  ./SOURCE_COMMIT
-aa7e1233ba58af35202b097aa024fbe4fd1d8a79c6fbc5867c9e4e31f0d66c9b  ./targets/qualcommbe/ipq95xx/packages/base-files-8~64eb250f.apk
+ebe7a8174b8ce4871e8eaeb2e02f2a7235aa6acb7c07d9f46fadbfc3e666ae69  ./targets/qualcommbe/ipq95xx/packages/base-files-8~f8275304.apk
 d87e53e55b8bba2b3abbde583f1db439666a2b254034bd9872712d01f5b444cb  ./targets/qualcommbe/ipq95xx/packages/blockd-2026.05.23~16718b6e-r1.apk
 aba5865618cc91563ff33bff1bc3405aa10452a91299ed637fc5f3099d56de44  ./targets/qualcommbe/ipq95xx/packages/block-mount-2026.05.23~16718b6e-r1.apk
 5a568b2a5ede95ac9cead2b2fb6517d7f214c9b4e9ecc6e96430a93faf96415b  ./targets/qualcommbe/ipq95xx/packages/dropbear-2026.95-r1.apk
@@ -250,7 +250,7 @@ ee122bdc3f716133dad3a9fccd92a714e9bad9104c01fc2dd62a9c1a6dfb63a8  ./targets/qual
 a9685455c45c7a785db66e7b8d824fa64ce793daa2ca6f790780a5c5efc8dc8b  ./targets/qualcommbe/ipq95xx/packages/libstdcpp6-14.3.0-r5.apk
 3b18de4ca9d79be46d656d973b69643046a4f5af5d434b008206319db3fb78eb  ./targets/qualcommbe/ipq95xx/packages/mtd-27.apk
 5da18de6364afda1323cf6125b4ce6da8b0198c8c4f9c6f88ba2395b08fc7bf5  ./targets/qualcommbe/ipq95xx/packages/nand-utils-2.3.0-r1.apk
-8ee3df556cff2c7a5a041f26a32205f6b941971849a9a5844be526c2518652c1  ./targets/qualcommbe/ipq95xx/packages/packages.adb
+8517e62b4489fc6bf4af486410aa3b3ccaed9f91af64e2bb7d154f2b36f7eec4  ./targets/qualcommbe/ipq95xx/packages/packages.adb
 12ebb5758c3d66a0386f094fdd956b4fb8c594f94f1684b7deaf6a2907f44801  ./targets/qualcommbe/ipq95xx/packages/ubi-utils-2.3.0-r1.apk
 036c3b03a35b2198a57abaa0bf0b192b808ea7d688f443852f50866f27ae6c29  ./targets/qualcommbe/ipq95xx/packages/uboot-envtools-2025.10-r5.apk
 1b346fb88badf6becfb983914c1008f5630b4e9543e7ea995048c7a7c3057c9d  ./version.buildinfo
